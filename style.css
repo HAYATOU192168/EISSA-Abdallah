@@ -1,0 +1,259 @@
+/* === RESET === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  body {
+    background: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  /* === NAVBAR === */
+  nav {
+    background: #111;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  nav .logo span {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #00adb5;
+  }
+  
+  nav .links {
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  nav .links a {
+    color: #ccc;
+    transition: 0.3s;
+  }
+  
+  nav .links a:hover {
+    color: #00adb5;
+  }
+  
+  nav .btn {
+    background: #00adb5;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+  }
+  
+  .bx-menu-alt-right {
+    display: none;
+    font-size: 2rem;
+    color: #00adb5;
+  }
+  
+  /* === HOME SECTION === */
+  #Home {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    padding: 3rem 2rem;
+    gap: 2rem;
+    align-items: center;
+    background: #e0f7fa;
+  }
+  
+  #Home img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .info-box h1 {
+    font-size: 2.5rem;
+    color: #111;
+  }
+  
+  .info-box h3 {
+    margin: 0.8rem 0;
+    color: #00adb5;
+  }
+  
+  .btn-box {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .btn {
+    background: #00adb5;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  /* === ABOUT SECTION === */
+  #About {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 3rem 2rem;
+    background: #fff;
+  }
+  
+  .about-box h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #00adb5;
+  }
+  
+  .skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .skills ul {
+    list-style: none;
+  }
+  
+  .skills li {
+    margin-bottom: 0.5rem;
+  }
+  
+  .skills i {
+    color: #00adb5;
+  }
+  
+  /* === SERVICES SECTION === */
+  #service {
+    padding: 3rem 2rem;
+    background: #f1f1f1;
+  }
+  
+  .service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  
+  .box {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .box img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    margin-top: 1rem;
+    border-radius: 8px;
+  }
+  
+  /* === CONTACT SECTION === */
+  #contact {
+    padding: 3rem 2rem;
+    background: #fff;
+  }
+  
+  form {
+    max-width: 600px;
+    margin: auto;
+    background: #f8f8f8;
+    padding: 2rem;
+    border-radius: 10px;
+  }
+  
+  .input-box {
+    margin-bottom: 1rem;
+  }
+  
+  .input-box span {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: bold;
+  }
+  
+  .input-box input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  form .btn {
+    margin-top: 1rem;
+    width: 100%;
+    text-align: center;
+  }
+  
+  /* === FOOTER === */
+  footer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    background: #222;
+    color: #ddd;
+  }
+  
+  .col-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  
+  .col-box i {
+    margin-right: 10px;
+    color: #00adb5;
+  }
+  
+  .social-icon {
+    margin-top: 1rem;
+  }
+  
+  .social-icon span {
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    cursor: pointer;
+    color: #00adb5;
+  }
+  
+  /* === SECTION HEADERS === */
+  .header {
+    text-align: center;
+    color: #00adb5;
+    font-size: 2rem;
+  }
+  
+  /* === RESPONSIVE === */
+  @media (max-width: 768px) {
+    nav .links {
+      display: none;
+    }
+  
+    .bx-menu-alt-right {
+      display: block;
+    }
+  
+    .info-box,
+    .about-box,
+    form {
+      text-align: center;
+    }
+  }
